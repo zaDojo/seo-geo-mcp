@@ -1,0 +1,10 @@
+{
+  "name": "zadojo",
+  "version": "1.0.33",
+  "description": "SEO, GEO and social media scheduling for Gemini CLI: free Search Console and GA4, site audits, keyword research, live Google results, backlinks, rank tracking, AI answer tracking and post scheduling.",
+  "mcpServers": {
+    "zadojo": {
+      "httpUrl": "https://app.zadojo.com/mcp"
+    }
+  }
+}
