@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "zadojo",
+  "version": "1.0.33",
+  "description": "SEO and AI search visibility MCP. Use free Google Search Console and Google Analytics data, run site audits, keyword research, SERP and competitor analysis, backlinks, rank tracking, local SEO, and GEO/AEO checks of how ChatGPT, Gemini and Google AI answers mention your brand.",
+  "author": {
+    "name": "zaDojo",
+    "email": "hello@zadojo.com",
+    "url": "https://zadojo.com"
+  },
+  "homepage": "https://zadojo.com",
+  "repository": "https://github.com/zadojo/seo-geo-mcp",
+  "license": "MIT",
+  "keywords": ["seo", "mcp", "search-console", "google-analytics", "ga4", "keyword-research", "serp", "competitor-research", "backlinks", "site-audit", "rank-tracking", "local-seo", "ai-visibility", "geo", "aeo"]
+}
